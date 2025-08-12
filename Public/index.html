@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suraksha Fitness</title>
+  <link rel="stylesheet" href="gym.css" />
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script defer src="gym.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="left">
+      <img src="img/logo.jpg" alt="Suraksha Fitness Logo" />
+      <div>SURAKSHA FITNESS</div>
+    </div>
+
+    <nav class="mid" id="navbar">
+      <ul class="navbar">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT US</a></li>
+        <li><a href="#trainers">TRAINERS</a></li>
+        <li><a href="#gallery">GALLERY</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <i class='bx bx-menu'></i>
+      </div>
+    </nav>
+
+    <div class="right">
+      <div class="btn">Register</div>
+    </div>
+  </header>
+
+  <section class="beaker" id="home">
+    <div class="text" data-aos="fade-up">
+      <span>Feel The Power</span>
+      <h1>THE BEST FITNESS EXPERIENCE</h1>
+      <h3>Strong Body </h3>
+        <h3>Stronger Mind</h3>
+        <h3>Unleash the Best in You</h3>
+    </div>
+  </section>
+
+<div id="authModal" class="modal-overlay">
+  <div id="authMessage" style="margin-top:10px; font-weight:bold;"></div>
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+
+    <div class="tab-buttons">
+      <button id="showLogin" class="active">Login</button>
+      <button id="showRegister">Register</button>
+    </div>
+
+    <div id="loginForm" class="auth-form">
+      <h2>Login</h2>
+      <form method="POST" action="/api/login">
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="password" name="password" placeholder="Password" required />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <div id="registerForm" class="auth-form hidden">
+      <h2>Register</h2>
+      <form method="POST" action="/api/register">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="password" name="password" placeholder="Password" required />
+        <button type="submit">Register</button>
+      </form>
+    </div>
+      <div id="authMessage" style="margin-top:10px; font-weight:bold;"></div>
+
+  </div>
+</div>
+
+  <section id="about" class="aboutus" data-aos="fade-right">
+    <h2>About Us</h2>
+    <p>We aim to deliver the best fitness experience. Open 6AM–10PM every day, we provide world-class equipment, certified trainers, and group classes tailored to your goals. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam ratione fugit aliquid accusantium quod veniam, repellat odio hic numquam adipisci voluptate sapiente soluta recusandae dignissimos nisi quia natus ut inventore.lorem Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique quo assumenda atque aliquid nostrum incidunt at expedita, eligendi quaerat ullam sapiente perferendis consequuntur laudantium ipsa quis asperiores placeat quos cupiditate? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Architecto quasi possimus aspernatur eaque molestias autem odio voluptate, ab incidunt provident dolores, sapiente laborum? Commodi eum necessitatibus consequatur quasi officia aut. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam libero, harum, tempore minus officia molestiae neque dolorum nulla accusantium reprehenderit corrupti distinctio aspernatur nam eos nemo quos ipsum, recusandae ipsa. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam nam nulla inventore iure perspiciatis aliquam ab tenetur ratione autem corporis enim repudiandae odit sit, veniam, nostrum, itaque aperiam qui quos.</p>
+  </section>
+
+  <section id="trainers" class="section" data-aos="fade-left">
+    <h2>Our Trainers</h2>
+    <div class="trainer-cards">
+      <div class="trainer">
+        <img src="img/gym_trainer1.jpg" alt="Trainer 1">
+        <h3>Ankush</h3>
+        <p>Strength Coach | 8+ Years Exp</p>
+      </div>
+      <div class="trainer">
+        <img src="img/gym_trainer2.jpg" alt="Trainer 1">
+        <h3>Akash</h3>
+        <p>Strength Coach | 5+ Years Exp</p>
+      </div>
+      <div class="trainer">
+        <img src="img/gym_trainer3.jpg" alt="Trainer 1">
+        <h3>Sofia</h3>
+        <p>Coach | 7+ Years Exp</p>
+      </div>
+      <div class="trainer">
+        <img src="img/gym_trainer4.jpg" alt="Trainer 2">
+        <h3>ABC</h3>
+        <p>Yoga & Wellness | 5+ Years Exp</p>
+      </div>
+      <div class="trainer">
+        <img src="img/gym_trainer5.jpg" alt="Trainer 2">
+        <h3>Sanky</h3>
+        <p>Coach | 8+ Years Exp</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section" data-aos="zoom-in">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="img/gym1.jpg" alt="Equipment" />
+      <img src="img/gym2.jpg" alt="Fitness Class" />
+      <img src="img/gym3.jpg" alt="Workout Area" />
+       <img src="img/gym4.jpg" alt="Equipment" />
+      <img src="img/gym5.jpg" alt="Fitness Class" />
+      <img src="img/gym6.jpg" alt="Workout Area" />
+       <img src="img/gym7.jpg" alt="Equipment" />
+      <img src="img/gym8.jpg" alt="Fitness Class" />
+      <img src="img/gym1.jpg" alt="Workout Area" />
+    </div>
+  </section>
+
+<center><button id="openBookingBtn" class="booking-btn">
+  Book Now
+</button></center>
+
+<div id="bookingModal" class="modal">
+  <div class="modal-content">
+    <span id="closeBookingBtn" class="close-btn">&times;</span>
+    
+    <h2>Book a Session</h2>
+    <form id="bookingForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="date" name="date" placeholder="Session date" required>
+      <input type="time" name="time" placeholder="Session time" required>
+      <select name="trainer" required>
+        <option value="" disabled selected>Select Trainer</option>
+        <option value="Ankush">Ankush</option>
+        <option value="Akash">Akash</option>
+        <option value="Sofia">Sofia</option>
+        <option value="ABC">ABC</option>
+        <option value="Sanky">Sanky</option>
+
+      </select>
+      <button type="submit" class="submit-btn">Submit Booking</button>
+    </form>
+    <p id="bookingMessage"></p>
+  </div>
+</div>
+
+
+  <section id="contact" class="section" data-aos="fade-up">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Address" required></textarea>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+    <iframe
+      src="https://www.google.com/maps/embed?..."
+      width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+
+  <footer class="final">
+    <h4 class="name">SURAKSHA FITNESS</h4>
+    <p>#10 Donglee estate, opposite to Extra Calories House, Bangalore - 560079.</p><br>
+
+    <div class="TC">
+      <h4>SITEMAP</h4><br>
+      <ul>
+        <li><a href="#">Terms and Conditions</a></li>
+        <li><a href="#">Membership Policy</a></li>
+        <li><a href="#">Reviews & Testimonials</a></li>
+        <li><a href="#">Frequently asked questions</a></li>
+        <li><a href="#">Get 1 Day Free Pass</a></li>
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Customer Service</a></li>
+      </ul>
+    </div><br>
+
+    <div class="media">
+      <h4>FOLLOW US</h4>
+      <a href="https://instagram.com"><i class='bx bxl-instagram'></i></a>
+      <a href="https://facebook.com"><i class='bx bxl-facebook'></i></a>
+      <a href="https://linkedin.com"><i class='bx bxl-linkedin-square'></i></a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+  <script defer src="gym.js"></script>
+
+
+  <footer class="final">
+    <p>&copy; 2024 Suraksha Fitness Gym. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
